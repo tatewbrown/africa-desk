@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-30T23:02:45.807Z",
+  "publishedAt": "2026-12-01T16:45:56.670Z",
   "editions": [
+    {
+      "date": "2026-12-01",
+      "label": "NEW REPORTING LEAD",
+      "headline": "Track MONUSCO’s security-reimbursement review.",
+      "summary": "A public UN audit and accepted management response set a December review target. Trace substantiated claims, stopped reimbursements and justified recoveries; current implementation and originality remain unconfirmed.",
+      "newDevelopedLeads": 1,
+      "health": {
+        "ok": 70,
+        "unavailable": 16,
+        "adapters": 3
+      },
+      "activeLeadIds": [
+        "drc-monusco-security-reimbursements",
+        "mozambique-nampula-government-recovery",
+        "uganda-easp-refugee-grid",
+        "madagascar-pickup-secrecy",
+        "tanzania-aircraft",
+        "zambia-recordings",
+        "sa-prison-records",
+        "botswana-recruitment",
+        "malawi-funding-certification"
+      ],
+      "fileNote": "Carried leads retain their original review dates.",
+      "queueNote": "OIOS report 2026/014 is a historical audit with a technical reissue, not a new December loss finding. Its estimate is extrapolated and management disputes blanket recovery. The 30 December target has not passed. Wider Eswatini and DRC discovery, archives and social checks remain partial."
+    },
     {
       "date": "2026-11-30",
       "label": "NO NEW FINDINGS",
@@ -901,6 +926,34 @@
           "url": "https://acleddata.com/update/mozambique-conflict-monitor-update-11-march-2026"
         }
       ]
+    },
+    {
+      "id": "drc-monusco-security-reimbursements",
+      "title": "Did MONUSCO fix its security-reimbursement controls?",
+      "country": "DRC",
+      "beat": "Security networks",
+      "status": "Reporting lead",
+      "firstReviewed": "2026-12-01",
+      "summary": "A public UN audit and management response set a 30 December deadline for reviewing certain residential security reimbursements. The reporting opportunity is to verify the promised controls and any justified recovery.",
+      "angle": "Follow the audit recommendations into implementation records: what payments stopped, which claims were substantiated and what was recovered. This is a potential original follow-up, with originality unconfirmed.",
+      "evidence": "OIOS report 2026/014, issued 29 June and technically reissued, audits 2024–25 processing. Physical PDF p. 2 records control weaknesses and improvements; p. 21 records the accepted review and 30 December 2026 target. Both pages were visually checked. Management also says some flagged claims already have evidence or need no additional documentation.",
+      "priorCoverage": "Exact, topic, older and French searches mostly returned official audit records, not a verified local investigation. Broader searches surfaced earlier UN reporting on security reimbursements; the underlying earlier audit has not been compared. Search gaps do not establish exclusivity.",
+      "gaps": "Completion, actual recoveries and a current implementation assessment remain unverified. The audit’s financial estimate is extrapolated, not a proven loss. Management acceptance is not completion, and the December target has not yet passed. An older index labels the original report withheld while the reissued PDF is publicly downloadable.",
+      "steps": [
+        "Obtain the latest public implementation assessment and compare each relevant action with its separate deadline.",
+        "Reconcile stopped, substantiated and recovered payments using aggregate records and the mission’s explanation.",
+        "Compare the earlier audit and local reporting before claiming novelty; exclude residential addresses and individual security arrangements."
+      ],
+      "sources": [
+        {
+          "label": "UN OIOS 2026/014 — physical PDF pp. 2 and 21",
+          "url": "https://oios.un.org/system/files/reports/2026_014_pd_reissued_28102026.pdf"
+        },
+        {
+          "label": "OIOS recommendation status table, July 2026 — historical baseline only",
+          "url": "https://oios.un.org/sites/default/files/2026-07/Rec_implementation_rate_IAD_20260731.pdf"
+        }
+      ]
     }
   ],
   "sources": [
@@ -913,7 +966,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s002",
@@ -924,7 +977,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s003",
@@ -935,7 +988,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s004",
@@ -946,7 +999,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: no listings extracted; adapter or manual review needed"
+      "collection": "1 Dec collection: no listings extracted; adapter or manual review needed"
     },
     {
       "id": "s005",
@@ -957,7 +1010,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s006",
@@ -968,7 +1021,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: no listings extracted; adapter or manual review needed"
+      "collection": "1 Dec collection: no listings extracted; adapter or manual review needed"
     },
     {
       "id": "s007",
@@ -979,7 +1032,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s008",
@@ -990,7 +1043,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s009",
@@ -1001,7 +1054,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s010",
@@ -1012,7 +1065,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s011",
@@ -1034,7 +1087,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s013",
@@ -1045,7 +1098,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s014",
@@ -1056,7 +1109,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: no listings extracted; adapter or manual review needed"
+      "collection": "1 Dec collection: no listings extracted; adapter or manual review needed"
     },
     {
       "id": "s015",
@@ -1067,7 +1120,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s016",
@@ -1111,7 +1164,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s020",
@@ -1133,7 +1186,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s022",
@@ -1155,7 +1208,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s024",
@@ -1166,7 +1219,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s025",
@@ -1177,7 +1230,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s026",
@@ -1199,7 +1252,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s028",
@@ -1221,7 +1274,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s030",
@@ -1287,7 +1340,7 @@
       ],
       "kind": "official-media",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s036",
@@ -1353,7 +1406,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s042",
@@ -1375,7 +1428,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s044",
@@ -1397,7 +1450,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s046",
@@ -1419,7 +1472,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s048",
@@ -1487,7 +1540,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s054",
@@ -1498,7 +1551,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s055",
@@ -1509,7 +1562,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s056",
@@ -1520,7 +1573,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s057",
@@ -1531,7 +1584,7 @@
       ],
       "kind": "reference",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s058",
@@ -1542,7 +1595,7 @@
       ],
       "kind": "archive",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s059",
@@ -1553,7 +1606,7 @@
       ],
       "kind": "archive",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s060",
@@ -1567,7 +1620,7 @@
       ],
       "kind": "archive",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s061",
@@ -1578,7 +1631,7 @@
       ],
       "kind": "archive",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s062",
@@ -1589,7 +1642,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s063",
@@ -1600,7 +1653,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s064",
@@ -1611,7 +1664,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s065",
@@ -1622,7 +1675,7 @@
       ],
       "kind": "primary",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s066",
@@ -1651,7 +1704,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s068",
@@ -1728,7 +1781,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s075",
@@ -1739,7 +1792,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s076",
@@ -1750,7 +1803,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s077",
@@ -1783,7 +1836,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s080",
@@ -1794,7 +1847,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s081",
@@ -1827,7 +1880,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s084",
@@ -1871,7 +1924,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s088",
@@ -1915,7 +1968,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s092",
@@ -1926,7 +1979,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s093",
@@ -1948,7 +2001,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s095",
@@ -1959,7 +2012,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s096",
@@ -1970,7 +2023,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s097",
@@ -2058,7 +2111,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s105",
@@ -2080,7 +2133,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s107",
@@ -2102,7 +2155,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s109",
@@ -2113,7 +2166,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s110",
@@ -2124,7 +2177,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s111",
@@ -2146,7 +2199,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s113",
@@ -2157,7 +2210,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s114",
@@ -2168,7 +2221,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s115",
@@ -2179,7 +2232,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s116",
@@ -2190,7 +2243,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s117",
@@ -2212,7 +2265,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s119",
@@ -2234,7 +2287,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s121",
@@ -2245,7 +2298,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s122",
@@ -2267,7 +2320,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s124",
@@ -2322,7 +2375,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s129",
@@ -2333,7 +2386,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s130",
@@ -2355,7 +2408,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s132",
@@ -2377,7 +2430,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s134",
@@ -2388,7 +2441,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s135",
@@ -2410,7 +2463,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s137",
@@ -2421,7 +2474,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s138",
@@ -2454,7 +2507,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s141",
@@ -2465,7 +2518,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s142",
@@ -2476,7 +2529,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s143",
@@ -2487,7 +2540,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s144",
@@ -2509,7 +2562,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s146",
@@ -2520,7 +2573,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s147",
@@ -2531,7 +2584,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s148",
@@ -2564,7 +2617,7 @@
       ],
       "kind": "reporting",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s151",
@@ -2575,7 +2628,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s152",
@@ -2586,7 +2639,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: source unavailable"
+      "collection": "1 Dec collection: source unavailable"
     },
     {
       "id": "s153",
@@ -2597,7 +2650,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s154",
@@ -2619,7 +2672,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s156",
@@ -2630,7 +2683,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s157",
@@ -2641,7 +2694,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s158",
@@ -2652,7 +2705,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s159",
@@ -2663,7 +2716,7 @@
       ],
       "kind": "research",
       "enabled": true,
-      "collection": "30 Nov collection: listings extracted"
+      "collection": "1 Dec collection: listings extracted"
     },
     {
       "id": "s160",
